@@ -1,6 +1,6 @@
 # VibeTerm downloads
 
-VibeTerm is a free terminal and remote session manager for Linux and Windows.
+VibeTerm is a free terminal and remote session manager for Linux. A Windows version is coming soon.
 
 Get the newest version from the [latest release](https://github.com/vibesembly/vibeterm-releases/releases/latest).
 
